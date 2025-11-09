@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "public": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/portofolio-tailwind.html"
+    },
+    {
+      "source": "/bootstrap",
+      "destination": "/portofolio-bootstrap.html"
+    },
+    {
+      "source": "/tailwind",
+      "destination": "/portofolio-tailwind.html"
+    },
+    {
+      "source": "/analisis",
+      "destination": "/NIM_Nama_Analisis.pdf"
+    }
+  ]
+}

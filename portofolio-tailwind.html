@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio Gema Fitri Ramadani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { soft: { green: '#a8d5ba', beige: '#f5f0e6', sage: '#8fb8a3', cream: '#fdf8f1' } } } } }
+  </script>
+  <style> body { background: linear-gradient(135deg, #fdf8f1 0%, #f5f0e6 100%); font-family: 'Segoe UI', sans-serif; } </style>
+</head>
+<body class="min-h-screen text-gray-800">
+
+<div class="container mx-auto p-6 max-w-6xl">
+
+  <!-- Bio -->
+  <section class="my-16">
+    <div class="flex flex-col md:flex-row items-center gap-10 bg-white/80 backdrop-blur-sm rounded-3xl p-10 shadow-lg border border-soft-green/20">
+      <div class="md:w-1/3 flex justify-center">
+        <img src="https://picsum.photos/400/400?random=1" alt="Gema" class="w-52 h-52 rounded-full object-cover shadow-xl border-4 border-soft-green">
+      </div>
+      <div class="md:w-2/3 text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold text-soft-green">Gema Fitri Ramadani</h1>
+        <h3 class="text-xl md:text-2xl text-gray-600 mt-2">Desainer Grafis & Penutur Cerita Visual</h3>
+        <p class="mt-5 text-lg text-gray-700 leading-relaxed">
+          Saya mengubah <strong>ide jadi gambar</strong>, <strong>mimpi jadi desain</strong>, dan <strong>kopi jadi deadline</strong>.<br>
+          <em>"Kalau desain saya nggak bikin Anda bilang 'Wah!', berarti saya lupa minum kopi pagi ini."</em>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section class="my-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-soft-green">Karya yang Lembut di Mata</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- 1. Branding Kafe -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+        <img src="https://loremflickr.com/600/400/coffee,branding" alt="Branding Kafe" class="w-full h-48 object-cover">
+        <div class="p-5 bg-gradient-to-br from-soft-beige to-soft-cream">
+          <h3 class="font-bold text-soft-green">Branding Kafe "Latte Art"</h3>
+          <p class="text-sm text-gray-600 mt-1">"Logo + kemasan yang bikin pengen ngopi."</p>
+        </div>
+      </div>
+
+      <!-- 2. UI App Keuangan -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+        <img src="https://loremflickr.com/600/400/finance,app,dashboard" alt="UI App" class="w-full h-48 object-cover">
+        <div class="p-5 bg-gradient-to-br from-soft-cream to-soft-beige">
+          <h3 class="font-bold text-soft-sage">UI App "Nabung Gampang"</h3>
+          <p class="text-sm text-gray-600 mt-1">"Desain bersih, saldo nggak bikin pusing."</p>
+        </div>
+      </div>
+
+      <!-- 3. Poster Konser Indie -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+        <img src="https://loremflickr.com/600/400/concert,poster,indie" alt="Poster Konser" class="w-full h-48 object-cover">
+        <div class="p-5 bg-gradient-to-br from-soft-beige to-soft-cream">
+          <h3 class="font-bold text-amber-700">Poster Konser "Malam Berisik"</h3>
+          <p class="text-sm text-gray-600 mt-1">"Tiket sold out 3 jam setelah rilis."</p>
+        </div>
+      </div>
+
+      <!-- 4. Ilustrasi Buku Anak -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+        <img src="https://loremflickr.com/600/400/children,book,illustration" alt="Ilustrasi" class="w-full h-48 object-cover">
+        <div class="p-5 bg-gradient-to-br from-soft-cream to-soft-beige">
+          <h3 class="font-bold text-indigo-700">Ilustrasi "Petualangan Kucing"</h3>
+          <p class="text-sm text-gray-600 mt-1">"Anak-anak bilang kucingnya bisa ngomong!"</p>
+        </div>
+      </div>
+
+      <!-- 5. Landing Page -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+        <img src="https://loremflickr.com/600/400/landing,page,website" alt="Landing Page" class="w-full h-48 object-cover">
+        <div class="p-5 bg-gradient-to-br from-soft-beige to-soft-cream">
+          <h3 class="font-bold text-rose-700">Landing Page "Skincare Glow Up"</h3>
+          <p class="text-sm text-gray-600 mt-1">"Konversi naik 40% dalam 2 minggu."</p>
+        </div>
+      </div>
+
+      <!-- 6. Kemasan Eco -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+        <img src="https://loremflickr.com/600/400/packaging,eco,product" alt="Kemasan" class="w-full h-48 object-cover">
+        <div class="p-5 bg-gradient-to-br from-soft-cream to-soft-beige">
+          <h3 class="font-bold text-emerald-700">Kemasan "Sabun Alam"</h3>
+          <p class="text-sm text-gray-600 mt-1">"Ramah bumi, cantik di rak."</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="my-16">
+    <div class="max-w-2xl mx-auto bg-white/90 backdrop-blur-sm rounded-3xl p-10 shadow-xl border border-soft-green/30">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-soft-green">Ayo, Ceritain Ide Anda!</h2>
+      <form class="space-y-6">
+        <input type="text" placeholder="Nama" class="w-full px-4 py-3 rounded-xl border border-soft-green/50 bg-white/70 focus:outline-none focus:ring-2 focus:ring-soft-green" required>
+        <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-xl border border-soft-green/50 bg-white/70 focus:outline-none focus:ring-2 focus:ring-soft-green" required>
+        <textarea rows="5" placeholder="Spill ide gila kamu..." class="w-full px-4 py-3 rounded-xl border border-soft-green/50 bg-white/70 focus:outline-none focus:ring-2 focus:ring-soft-green resize-none" required></textarea>
+        <div class="text-center">
+          <button type="submit" class="px-8 py-3 bg-gradient-to-r from-soft-green to-soft-sage text-white font-bold rounded-full shadow-md hover:from-soft-sage hover:to-soft-green transition">
+            Kirim Pesan Ajaib
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
